@@ -39,7 +39,7 @@ source-repository head
 
 custom-setup
   setup-depends:
-      Cabal >=3 && <3.13
+      Cabal >= 3.14
     , base >=4.10 && <4.21
     , proto-lens-setup ==0.4.*
 
